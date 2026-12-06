@@ -23,11 +23,15 @@ An ongoing computational project using public bulk and single-cell RNA-seq data 
 - Liver metastases vs primaries, adjusted for subtype and tumour content and filtered for liver and pancreas tissue background: 32 up / 78 down genes (from 445 / 608 naive). Lower MHC class II antigen presentation and interferon/T-cell recruitment genes (HLA-DR/DP/DQ, CD74, CXCL9; GO padj 9e-16) suggest immunologically colder liver metastases; a non-significant hypoxia/glycolysis hint (HK2, VEGFA, NDRG1) may reflect autopsy sampling.
 - GSE21501 (Stratford 2010) was checked as a third survival cohort, but an expression-based overlap check showed 89 of its 102 survival patients are the same patients as GSE71729 primaries (profile correlation > 0.6 and identical survival months), so it is not independent and was not used for validation.
 
+**Phase 3 (GSE154778, single-cell; 10 primaries, 6 metastases from needle biopsies of living patients):**
+- 14,070 cells after QC; genes matched across three Cell Ranger references by Ensembl ID. Cell types: cancer, macrophages, T/NK, two fibroblast types, endothelial. Cancer cells cluster by patient; normal cells are shared.
+- Comparing one value per patient: macrophages in metastases express less MHC class II (p = 0.008; holds without the atypical MET05 and for individual genes HLA-DRA, HLA-DRB1, CD74), explaining the bulk Phase 2 signal at the cell level. Cancer-cell MHC class II is also lower but borderline after removing cells with immune RNA (p = 0.052). Hypoxia leans higher in metastatic cancer cells (p = 0.14, not significant). The bulk basal shift is not seen in cancer cells (p = 0.49).
+
 **Limitations:** only 4 normal samples; bulk tissue (purity and composition confound immune genes); no independent validation yet.
 
 ## Next steps
 
-1. Primary vs metastatic cells at single-cell level (GSE154778, Seurat)
+1. Macrophage subtypes in metastases vs primaries (GSE154778)
 2. Pan-cancer and normal-tissue specificity (TCGA Pan-Cancer, GTEx)
 
 ## Repository structure
