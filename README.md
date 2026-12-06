@@ -47,6 +47,8 @@ scripts/
   10_subtype_score_metastasis.R   basal-classical score, organ background, metastases vs primaries
   11_liver_metastasis_genes.R     liver-met genes beyond subtype, tumour content and tissue background
   12_gse21501_overlap_check.R     GSE21501 processing and patient-overlap check with GSE71729
+  13_gse154778_qc_clustering.R    single-cell: loading, QC, clustering, cell-type labels
+  14_gse154778_programs.R         single-cell: program scores, metastasis vs primary per cell type
 results/
   tables/                    DESeq2 results, DEG lists, enrichment tables
   figures/                   volcano plots, heatmap, enrichment and survival plots
