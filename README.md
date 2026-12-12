@@ -26,13 +26,13 @@ An ongoing computational project using public bulk and single-cell RNA-seq data 
 **Phase 3 (GSE154778, single-cell; 10 primaries, 6 metastases from needle biopsies of living patients):**
 - 14,070 cells after QC; genes matched across three Cell Ranger references by Ensembl ID. Cell types: cancer, macrophages, T/NK, two fibroblast types, endothelial. Cancer cells cluster by patient; normal cells are shared.
 - Comparing one value per patient: macrophages in metastases express less MHC class II (p = 0.008; holds without the atypical MET05 and for individual genes HLA-DRA, HLA-DRB1, CD74), explaining the bulk Phase 2 signal at the cell level. Cancer-cell MHC class II is also lower but borderline after removing cells with immune RNA (p = 0.052). Hypoxia leans higher in metastatic cancer cells (p = 0.14, not significant). The bulk basal shift is not seen in cancer cells (p = 0.49).
+- Macrophage subclusters: primary and metastatic macrophages barely overlap. The MHC class II-rich antigen-presenting type is nearly absent from metastases, which are dominated by low-MHC class II VSIG4+ MARCO+ SPP1+ macrophages (CD5L-/TIMD4-, so not classic Kupffer cells) and monocyte-like cells. The macrophage MHC class II drop therefore looks mainly like a change in composition, not suppression within a shared type (caveats: subclusters are dominated by one or two patients; biopsies vs resections).
 
 **Limitations:** only 4 normal samples; bulk tissue (purity and composition confound immune genes); no independent validation yet.
 
 ## Next steps
 
-1. Macrophage subtypes in metastases vs primaries (GSE154778)
-2. Pan-cancer and normal-tissue specificity (TCGA Pan-Cancer, GTEx)
+1. Pan-cancer and normal-tissue specificity (TCGA Pan-Cancer, GTEx)
 
 ## Repository structure
 
@@ -53,6 +53,7 @@ scripts/
   12_gse21501_overlap_check.R     GSE21501 processing and patient-overlap check with GSE71729
   13_gse154778_qc_clustering.R    single-cell: loading, QC, clustering, cell-type labels
   14_gse154778_programs.R         single-cell: program scores, metastasis vs primary per cell type
+  15_gse154778_macrophage_subtypes.R  single-cell: macrophage subclusters and MHC class II
 results/
   tables/                    DESeq2 results, DEG lists, enrichment tables
   figures/                   volcano plots, heatmap, enrichment and survival plots

@@ -1,0 +1,7 @@
+"subcluster","cells","pct_metastasis","MHCII_median","pct_cancer_RNA","cells_clean","MHCII_median_clean"
+"0 C1Q+ APOE+ TAM",600,2,2.266,43.8,337,2.218
+"1 Monocyte-like (P)",388,1,1.633,27.3,282,1.572
+"2 Antigen-presenting",213,6.6,3.047,42.7,122,3.063
+"3 Monocyte-like (M)",163,87.1,1.72,54,75,1.355
+"4 VSIG4+ MARCO+ SPP1+",156,94.2,0.997,31.4,107,0.921
+"5 Dividing",44,15.9,2.005,52.3,21,1.915
